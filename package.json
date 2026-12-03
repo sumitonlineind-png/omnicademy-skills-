@@ -1,0 +1,10 @@
+{
+  "name": "omnicademy-skills",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Omnicademy Skills: free digital-skills courses for students in grades 8 to 12",
+  "scripts": {
+    "test": "node --test"
+  }
+}
